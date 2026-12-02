@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-01T09:37:38+01:00",
- "data_as_of": "2026-11-27",
+ "generated_at": "2026-12-02T16:13:09+01:00",
+ "data_as_of": "2026-12-01",
  "app_name": "Finan",
  "app_url": "https://dashpulseco.github.io/Finance/",
- "headline": "Finan: INVEST signal on 1 of 3 indices",
- "overall_level": "invest",
- "contribution_due": true,
+ "headline": "Finan: no signal today",
+ "overall_level": "none",
+ "contribution_due": false,
  "contribution_day": 1,
  "data_status": "live",
  "stale": false,
@@ -20,7 +20,7 @@
  "schedule": {
   "cron_utc": "30 18 * * 1-5",
   "note": "Weekdays after the European close: 20:30 Madrid in summer, 19:30 in winter",
-  "next_check": "2026-12-01T18:30:00+00:00"
+  "next_check": "2026-12-02T18:30:00+00:00"
  },
  "indices": [
   {
@@ -28,17 +28,17 @@
    "fund_held": "Fidelity MSCI World Index Fund P-ACC-EUR (IE00BYX5NX33)",
    "ticker": "EUNL.DE",
    "currency": "EUR",
-   "last_close": 127.2,
-   "last_date": "2026-11-27",
+   "last_close": 129.98,
+   "last_date": "2026-12-01",
    "ath": 132.25,
    "ath_date": "2026-10-12",
-   "below_ath_pct": 3.8,
+   "below_ath_pct": 1.7,
    "high_52w": 132.25,
-   "below_52w_pct": 3.8,
-   "sma200": 122.84,
-   "vs_sma200_pct": 3.5,
-   "change_1m_pct": -3.3,
-   "ytd_pct": 13.8,
+   "below_52w_pct": 1.7,
+   "sma200": 123.01,
+   "vs_sma200_pct": 5.7,
+   "change_1m_pct": 0.2,
+   "ytd_pct": 16.3,
    "ytd_base_date": "2025-12-30",
    "history_start": "2009-09-25",
    "verdict": "No signal",
@@ -48,10 +48,6 @@
    "source": "live",
    "note": "",
    "drawdown_history": [
-    {
-     "date": "2023-12-01",
-     "drawdown_pct": 0.0
-    },
     {
      "date": "2023-12-08",
      "drawdown_pct": 0.0
@@ -675,6 +671,10 @@
     {
      "date": "2026-11-27",
      "drawdown_pct": -3.82
+    },
+    {
+     "date": "2026-12-01",
+     "drawdown_pct": -1.72
     }
    ],
    "thresholds": {
@@ -689,17 +689,17 @@
    "fund_held": "Vanguard Global Small-Cap Index Fund EUR Acc (IE00B42W3S00)",
    "ticker": "IUSN.DE",
    "currency": "EUR",
-   "last_close": 9.12,
-   "last_date": "2026-11-27",
+   "last_close": 9.26,
+   "last_date": "2026-12-01",
    "ath": 9.33,
    "ath_date": "2026-08-17",
-   "below_ath_pct": 2.3,
+   "below_ath_pct": 0.8,
    "high_52w": 9.33,
-   "below_52w_pct": 2.3,
+   "below_52w_pct": 0.8,
    "sma200": 8.83,
-   "vs_sma200_pct": 3.3,
-   "change_1m_pct": -0.5,
-   "ytd_pct": 17.2,
+   "vs_sma200_pct": 4.8,
+   "change_1m_pct": 1.4,
+   "ytd_pct": 19.0,
    "ytd_base_date": "2025-12-30",
    "history_start": "2018-04-26",
    "verdict": "No signal",
@@ -709,10 +709,6 @@
    "source": "live",
    "note": "",
    "drawdown_history": [
-    {
-     "date": "2023-12-01",
-     "drawdown_pct": -12.33
-    },
     {
      "date": "2023-12-08",
      "drawdown_pct": -10.56
@@ -1336,6 +1332,10 @@
     {
      "date": "2026-11-27",
      "drawdown_pct": -2.26
+    },
+    {
+     "date": "2026-12-01",
+     "drawdown_pct": -0.78
     }
    ],
    "thresholds": {
@@ -1350,33 +1350,26 @@
    "fund_held": "Vanguard Emerging Markets Stock Index Fund EUR Acc (IE0031786696)",
    "ticker": "IS3N.DE",
    "currency": "EUR",
-   "last_close": 43.49,
-   "last_date": "2026-11-27",
+   "last_close": 45.67,
+   "last_date": "2026-12-01",
    "ath": 50.69,
    "ath_date": "2026-06-22",
-   "below_ath_pct": 14.2,
+   "below_ath_pct": 9.9,
    "high_52w": 50.69,
-   "below_52w_pct": 14.2,
-   "sma200": 45.61,
-   "vs_sma200_pct": -4.6,
-   "change_1m_pct": -5.6,
-   "ytd_pct": 13.4,
+   "below_52w_pct": 9.9,
+   "sma200": 45.64,
+   "vs_sma200_pct": 0.1,
+   "change_1m_pct": 1.6,
+   "ytd_pct": 19.1,
    "ytd_base_date": "2025-12-30",
    "history_start": "2014-06-11",
-   "verdict": "INVEST signal: 14.2% below ATH",
-   "tier": "INVEST",
-   "level": "invest",
-   "supporting": [
-    "14.2% below 52-week high",
-    "4.6% below 200-day MA"
-   ],
+   "verdict": "No signal",
+   "tier": null,
+   "level": "none",
+   "supporting": [],
    "source": "live",
    "note": "",
    "drawdown_history": [
-    {
-     "date": "2023-12-01",
-     "drawdown_pct": -15.07
-    },
     {
      "date": "2023-12-08",
      "drawdown_pct": -15.2
@@ -2000,6 +1993,10 @@
     {
      "date": "2026-11-27",
      "drawdown_pct": -14.19
+    },
+    {
+     "date": "2026-12-01",
+     "drawdown_pct": -9.9
     }
    ],
    "thresholds": {
