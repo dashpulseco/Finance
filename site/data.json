@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-25T00:07:51+01:00",
+ "generated_at": "2026-12-26T00:05:43+01:00",
  "data_as_of": "2026-12-23",
  "app_name": "Finan",
  "app_url": "https://dashpulseco.github.io/Finance/",
@@ -20,7 +20,7 @@
  "schedule": {
   "cron_utc": "30 18 * * 1-5",
   "note": "Weekdays after the European close: 20:30 Madrid in summer, 19:30 in winter",
-  "next_check": "2026-12-25T18:30:00+00:00"
+  "next_check": "2026-12-28T18:30:00+00:00"
  },
  "indices": [
   {
