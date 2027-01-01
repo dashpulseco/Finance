@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T00:47:31+01:00",
+ "generated_at": "2027-01-02T00:55:35+01:00",
  "data_as_of": "2026-12-30",
  "app_name": "Finan",
  "app_url": "https://dashpulseco.github.io/Finance/",
  "headline": "Finan: INVEST signal on 1 of 3 indices",
  "overall_level": "invest",
- "contribution_due": true,
+ "contribution_due": false,
  "contribution_day": 1,
  "data_status": "live",
  "stale": false,
@@ -20,7 +20,7 @@
  "schedule": {
   "cron_utc": "30 18 * * 1-5",
   "note": "Weekdays after the European close: 20:30 Madrid in summer, 19:30 in winter",
-  "next_check": "2027-01-01T18:30:00+00:00"
+  "next_check": "2027-01-04T18:30:00+00:00"
  },
  "indices": [
   {
